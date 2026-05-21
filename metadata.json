@@ -1,0 +1,6 @@
+{
+  "name": "Vector Space Explorer",
+  "description": "An interactive, educational client-side vector embedding exploration and visualization app. Embed words, apply Dimensionality Reduction, perform Vector Algebra, and play Semantic Word Hot & Cold games.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
