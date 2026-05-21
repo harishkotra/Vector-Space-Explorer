@@ -4,6 +4,19 @@ A real-time, interactive educational visualizer designed to demystify high-dimen
 
 Built in React 18 with Vite, Tailwind CSS, and a custom HTML5 canvas rendering engine, this application bridges the gap between complex linear algebra concepts and developer intuition.
 
+### Screenshots
+
+<img width="1392" height="1183" alt="Screenshot at May 21 22-04-49" src="https://github.com/user-attachments/assets/dfc748b2-f62c-44c9-a25d-1f1dedcffb04" />
+<img width="1421" height="1189" alt="Screenshot at May 21 22-04-59" src="https://github.com/user-attachments/assets/45505d6a-66e1-4c69-8c8a-74ab056cd9cf" />
+<img width="1528" height="1173" alt="Screenshot at May 21 22-05-14" src="https://github.com/user-attachments/assets/f93679cc-b6a5-4626-8b5f-e3010561379e" />
+<img width="1439" height="1188" alt="Screenshot at May 21 22-05-25" src="https://github.com/user-attachments/assets/f98698ed-2565-4f68-830d-e42d9193ae05" />
+<img width="819" height="612" alt="Screenshot at May 21 22-05-41" src="https://github.com/user-attachments/assets/c758bf06-3227-49e3-b874-efd2cfb3d2db" />
+<img width="1413" height="1185" alt="Screenshot at May 21 22-05-47" src="https://github.com/user-attachments/assets/f1014215-15ad-4764-88fa-fb6c8d779fb8" />
+<img width="1526" height="1188" alt="Screenshot at May 21 22-05-55" src="https://github.com/user-attachments/assets/4de3ef65-ce25-4aea-9d8d-108543d21cda" />
+<img width="579" height="681" alt="Screenshot at May 21 22-06-06" src="https://github.com/user-attachments/assets/3314fae9-6f80-4147-9f1b-29be5b61b44a" />
+<img width="562" height="680" alt="Screenshot at May 21 22-06-14" src="https://github.com/user-attachments/assets/a03d1af2-f2d6-445a-a010-dd71beb2efad" />
+<img width="558" height="689" alt="Screenshot at May 21 22-06-21" src="https://github.com/user-attachments/assets/7c441586-7f9c-417b-9474-5a1c5c0df9ed" />
+
 ## Key Features
 
 - **Constellation Arena (2D Projection Canvas)**: An interactive graphic workspace that renders word embeddings as "nodes" in a cosmic galaxy. Hover, select, and inspect relationships in real-time.
@@ -69,7 +82,7 @@ Ensure you have **Node.js (v18+)** and **npm** or **pnpm** installed on your sys
 
 ### 1. Fork and Clone the Repository
 ```bash
-git clone https://github.com/harishkotra/vector-space-explorer.git
+git clone https://github.com/harishkotra/Vector-Space-Explorer.git
 cd vector-space-explorer
 ```
 
